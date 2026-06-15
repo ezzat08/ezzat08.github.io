@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Modeling Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f9;
+            text-align: center;
+        }
+        h1 { color: #333; }
+        .viewer-container {
+            width: 80%;
+            max-width: 800px;
+            height: 500px;
+            margin: 20px auto;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        model-viewer {
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to My 3D Portfolio</h1>
+    <p>Interact with my latest 3D model below. Click and drag to rotate, scroll to zoom.</p>
+
+    <div class="viewer-container">
+        <!-- Import Google's Model-Viewer component -->
+        <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+
+        <!-- Display the model -->
+        <model-viewer 
+            src="SmartBinModel.glb" 
+            camera-controls 
+            auto-rotate 
+            shadow-intensity="1" 
+            alt="My 3D Project Model">
+        </model-viewer>
+    </div>
+
+</body>
+</html>
